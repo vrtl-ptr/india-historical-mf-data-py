@@ -2464,15 +2464,6 @@ Bank of India Mutual Fund
 153299;Bank of India Money Market Fund - Regular - Monthly IDCW;Regular Plan;Monthly IDCW;INF761K01GW8;INF761K01GV0;10.0608;01-Sep-2026
 153301;Bank of India Money Market Fund - Regular - Weekly IDCW;Regular Plan;Weekly IDCW;;INF761K01GU2;10.0535;01-Sep-2026
 
-Edelweiss Mutual Fund
-140236;Edelweiss Money Market Fund - Direct Plan - Annual - IDCW Option;Direct Plan;Annual IDCW;INF843K01CI2;INF843K01CH4;31.8006;01-Sep-2026
-140237;Edelweiss Money Market Fund - Direct Plan - Growth Option;Direct Plan;Growth;INF843K01CE1;;33.8222;01-Sep-2026
-140235;Edelweiss Money Market Fund - Direct Plan - IDCW Option;Direct Plan;IDCW;INF843K01CF8;INF843K01CG6;29.7308;01-Sep-2026
-140230;Edelweiss Money Market Fund - Institutional Plan - Growth Option;;;INF843K01377;;26.0664;01-Sep-2026
-140233;Edelweiss Money Market Fund - Regular Plan - Annual - IDCW Option;Regular Plan;Annual IDCW;INF843K01922;INF843K01914;28.1971;01-Sep-2026
-140229;Edelweiss Money Market Fund - Regular Plan - Growth Option;Regular Plan;Growth;INF843K01344;;30.4608;01-Sep-2026
-140232;Edelweiss Money Market Fund - Regular Plan - IDCW Option;Regular Plan;IDCW;INF843K01351;INF843K01369;26.8438;01-Sep-2026
-
 Franklin Templeton Mutual Fund
 118506;Franklin India Money Market Fund - Direct - Growth;Direct Plan;Retail Plan Growth;INF090I01GV8;;55.9393;01-Sep-2026
 152200;Franklin India Money Market Fund - DP - Wkly IDCW R;Direct Plan;Retail Plan Weekly IDCW;INF090I01WV5;INF090I01WW3;10.0945;01-Sep-2026
@@ -4944,9 +4935,6 @@ Edelweiss Mutual Fund
 HDFC Mutual Fund
 113049;HDFC Gold ETF - Growth Option;;Growth Option;INF179KC1981;;129.864;01-Sep-2026
 
-HSBC Mutual Fund
-154294;HSBC Gold ETF;Direct Plan;Growth;INF336L01RX2;;132.2371;01-Sep-2026
-
 ICICI Prudential Mutual Fund
 113076;ICICI Prudential Gold ETF;;;INF109KC1NT3;;130.1678;01-Sep-2026
 
@@ -5154,7 +5142,6 @@ Nippon India Mutual Fund
 140107;CPSE ETF;Direct Plan;;INF457M01133;;92.9073;01-Sep-2026
 153569;Nippon India BSE Sensex Next 30 ETF;Direct Plan;;INF204KC1EZ3;;42.6881;01-Sep-2026
 131331;Nippon India ETF BSE Sensex;Direct Plan;;INF204KA1UN7;;885.4155;01-Sep-2026
-147579;Nippon India ETF BSE Sensex Next 50;Direct Plan;;INF204KB15D0;;93.1217;01-Sep-2026
 140095;Nippon India ETF Hang Seng BeES;Direct Plan;;INF204KB19I1;;455.5063;01-Sep-2026
 121146;Nippon India ETF Nifty 100;Direct Plan;;INF204K014N5;;267.1092;01-Sep-2026
 140086;Nippon India ETF Nifty 1D Rate Liquid BeES - DAILY IDCW Option;Direct Plan;;INF732E01037;;1000.0000;01-Sep-2026
@@ -6812,6 +6799,15 @@ DSP Mutual Fund
 123287;DSP Money Market Fund - Regular Plan - IDCW - Daily;Regular Plan;Daily IDCW;;INF740KA1PC1;10.1021;01-Sep-2026
 100089;DSP Money Market Fund - Regular Plan - IDCW - Monthly;Regular Plan;Monthly IDCW;INF740K01722;INF740K01AK0;11.0147;01-Sep-2026
 
+Edelweiss Mutual Fund
+140236;Edelweiss Money Market Fund - Direct Plan - Annual - IDCW Option;Direct Plan;Annual IDCW;INF843K01CI2;INF843K01CH4;31.8006;01-Sep-2026
+140237;Edelweiss Money Market Fund - Direct Plan - Growth Option;Direct Plan;Growth;INF843K01CE1;;33.8222;01-Sep-2026
+140235;Edelweiss Money Market Fund - Direct Plan - IDCW Option;Direct Plan;IDCW;INF843K01CF8;INF843K01CG6;29.7308;01-Sep-2026
+140230;Edelweiss Money Market Fund - Institutional Plan - Growth Option;;;INF843K01377;;26.0664;01-Sep-2026
+140233;Edelweiss Money Market Fund - Regular Plan - Annual - IDCW Option;Regular Plan;Annual IDCW;INF843K01922;INF843K01914;28.1971;01-Sep-2026
+140229;Edelweiss Money Market Fund - Regular Plan - Growth Option;Regular Plan;Growth;INF843K01344;;30.4608;01-Sep-2026
+140232;Edelweiss Money Market Fund - Regular Plan - IDCW Option;Regular Plan;IDCW;INF843K01351;INF843K01369;26.8438;01-Sep-2026
+
 Groww Mutual Fund
 153982;Groww Money Market Fund Direct Growth;Direct Plan;Growth;INF666M01MW3;;10.4657;01-Sep-2026
 153991;Groww Money Market Fund Direct IDCW;Direct Plan;Income Distribution cum capital withdrawal;INF666M01MX1;INF666M01MY9;10.4655;01-Sep-2026
@@ -7925,12 +7921,12 @@ UTI Mutual Fund
 126942;UTI Banking & PSU Debt Fund - Direct Plan - Discontinued Quarterly IDCW;Direct Plan;Discontinued Quarterly IDCW;INF789F016Z4;INF789F017Z2;17.8368;01-Sep-2026
 126940;UTI Banking & PSU Debt Fund - Direct Plan - Growth Option;Direct Plan;Growth;INF789F015Z6;;23.9649;01-Sep-2026
 141375;UTI Banking & PSU Debt Fund - Direct Plan - Half-Yearly IDCW;Direct Plan;Half yearly IDCW;INF789FA1U87;INF789FA1U95;15.9025;01-Sep-2026
-134026;UTI Banking & PSU Debt Fund - Direct Plan - Monthly IDCW;Direct Plan;Monthly IDCW;INF789FC1HE1;INF789FC1HF8;13.7366;01-Sep-2026
+134026;UTI Banking & PSU Debt Fund - Direct Plan - Monthly IDCW;Direct Plan;Monthly IDCW;INF789FC1HC5;INF789FC1HD3;13.7366;01-Sep-2026
 140116;UTI Banking & PSU Debt Fund - Regular Plan - Annual IDCW;Regular Plan;Annual IDCW;INF789FA1U46;INF789FA1U53;13.424;01-Sep-2026
 133971;UTI Banking & PSU Debt Fund - Regular Plan - Discontinued Flexi IDCW;Regular Plan;Discontinued Flexi IDCW;INF789FA1U61;INF789FA1U79;15.7553;01-Sep-2026
 126941;UTI Banking & PSU Debt Fund - Regular Plan - Discontinued Quarterly IDCW;Regular Plan;Discontinued Quarterly IDCW;INF789F012Z3;INF789F013Z1;16.1228;01-Sep-2026
 139407;UTI Banking & PSU Debt Fund - Regular Plan - Half-Yearly IDCW;Regular Plan;Half yearly IDCW;INF789FA1U20;INF789FA1U38;15.6893;01-Sep-2026
-136110;UTI Banking & PSU Debt Fund - Regular Plan - Monthly IDCW;Regular Plan;Monthly IDCW;INF789FC1HC5;INF789FC1HD3;13.4578;01-Sep-2026
+136110;UTI Banking & PSU Debt Fund - Regular Plan - Monthly IDCW;Regular Plan;Monthly IDCW;INF789FC1HE1;INF789FC1HF8;13.4578;01-Sep-2026
 126939;UTI Banking & PSU Debt Fund- Regular Plan - Growth Option;Regular Plan;Growth;INF789F014Z9;;23.494;01-Sep-2026
 
 Open Ended Schemes ( Income/Debt Oriented Schemes - Gilt Fund )
@@ -10476,6 +10472,9 @@ Motilal Oswal Mutual Fund
 154551;Motilal Oswal Nifty Metal ETF;;;INF247L01HG7;;13.1895;01-Sep-2026
 154552;Motilal Oswal Nifty Oil & Gas ETF;;;INF247L01HH5;;11.1490;01-Sep-2026
 
+Nippon India Mutual Fund
+147579;Nippon India ETF BSE Sensex Next 50;Direct Plan;;INF204KB15D0;;93.1217;01-Sep-2026
+
 UTI Mutual Fund
 146388;UTI - BSE Sensex Next 50 Exchange Traded Fund;Direct Plan;Growth;INF789F1AUU3;;95.121;01-Sep-2026
 141665;UTI Nifty Next 50 Exchange Traded Fund;Direct Plan;Growth;INF789F1AUW9;;78.7813;01-Sep-2026
@@ -10550,6 +10549,9 @@ DSP Mutual Fund
 
 Groww Mutual Fund
 152957;Groww Gold ETF;;;INF666M01OE7;;14.8461;01-Sep-2026
+
+HSBC Mutual Fund
+154294;HSBC Gold ETF;Direct Plan;Growth;INF336L01RX2;;132.2371;01-Sep-2026
 
 Invesco Mutual Fund
 112368;Invesco India Gold Exchange Traded Fund;Regular Plan;Growth;INF205KA1BP1;;132.176;01-Sep-2026
